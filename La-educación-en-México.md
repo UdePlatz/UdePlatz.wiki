@@ -1,0 +1,1 @@
+Problemas de clases. Predefinición de roles sociales a través de la educación que acentúan la brecha social.
